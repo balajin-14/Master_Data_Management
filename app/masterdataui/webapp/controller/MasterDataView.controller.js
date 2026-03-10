@@ -39,6 +39,7 @@ sap.ui.define([
         },
 
         onMenuToggle: function () {
+            if (window.innerWidth <= 480) { return; }
             var oView = this.getView();
             var oDrawer = oView.byId("drawerPanel");
             var oOverlay = oView.byId("drawerOverlay");

@@ -1,404 +1,325 @@
-.dmApp.sapMApp,
-.dmMainPage.sapMPage,
-.dmMainPage > .sapMPageBg {
-    background: #f1f5f9 !important;
-}
-.dmMainPage .sapMPageHeader {
-    position: relative !important;
-    z-index: 100 !important;
-}
-.dmMainPage .sapMPageScroll {
-    position: relative !important;
-    z-index: 1 !important;
-}
-
 .dmHeader.sapMTB {
-    background: #ffffff !important;
-    border-bottom: 1px solid #e2e8f0 !important;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.06) !important;
-    min-height: 3.5rem !important;
-    padding: 0 1rem !important;
-    z-index: 100 !important;
-    position: relative !important;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    min-height: 3.5rem;
+    z-index: 100;
+    position: relative;
 }
 
 .dmMenuBtn.sapMBtn .sapMBtnInner {
-    background: #f8fafc !important;
-    border: 1.5px solid #e2e8f0 !important;
-    border-radius: 8px !important;
-    width: 36px !important;
-    height: 36px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    transition: all 0.18s ease !important;
-    margin-right: 1rem !important;
-    margin-top: -0.2rem !important;
+    background: #f8fafc;
+    border-radius: 8px;
+    box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.25);
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.18s ease;
+    margin-right: 0.3rem;
+    margin-top: -0.2rem;
 }
+
 .dmMenuBtn.sapMBtn:hover .sapMBtnInner {
-    background: #eff6ff !important;
-    border-color: #3b82f6 !important;
-    transform: scale(1.04) !important;
+    background: #eff6ff;
+    border-color: #000000;
+    transform: scale(1.04);
 }
+
 .dmMenuBtn .sapUiIcon {
-    color: #374151 !important;
-    font-size: 1rem !important;
-}
-
-
-.dmHeaderTitle.sapMTitle {
-    font-size: 1.150rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.03em !important;
-    background: linear-gradient(90deg,#3a258c,#6540db);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-.dmHeaderTitle.sapMTitle::before {
-    content: "◆ ";
-    color: #3a258c;
-    font-size: 0.8rem;
+    color: #000000 !important;
+    font-size: 1rem;
 }
 
 .dmAvatarBtn.sapMBtn .sapMBtnInner {
-    width: 2rem !important;
-    height: 2rem !important;
-    min-width: 2rem !important;
-    border-radius: 50% !important;
-    background: linear-gradient(135deg, #2563eb, #0ea5e9) !important;
-    border: 2px solid #e2e8f0 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0 !important;
-    margin-right: 0.25rem !important;
-    box-shadow: 0 1px 4px rgba(37,99,235,0.3) !important;
-    transition: box-shadow 0.18s, transform 0.15s !important;
-}
-.dmAvatarBtn.sapMBtn:hover .sapMBtnInner {
-    box-shadow: 0 0 0 3px rgba(59,130,246,0.25) !important;
-    transform: scale(1.06) !important;
-}
-.dmAvatarBtn .sapMBtnContent {
-    color: #fff !important;
-    font-size: 0.65rem !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.04em !important;
-}
-.dmHeaderLogo {
-    width: 48px !important;
-    height: 48px !important;
-    margin-right: 0.5rem;
-    margin-left: -0.5rem !important;
-    border-radius: 6px;
+    width: 2rem;
+    height: 2rem;
+    min-width: 2rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    border: 2px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin-right: 0.25rem;
+    box-shadow: 0 1px 4px rgba(37, 99, 235, 0.3);
+    transition: box-shadow 0.18s, transform 0.15s;
 }
 
+.dmAvatarBtn .sapMBtnContent {
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
 
 .dmDrawerOverlay.sapMBtn,
 .dmDrawerOverlay.sapMBtn .sapMBtnInner {
-    position: fixed !important;
-    inset: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    background: rgba(15,23,42,0.40) !important;
-    backdrop-filter: blur(3px) !important;
-    z-index: 200 !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
-    transition: opacity 0.25s ease !important;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: rgba(15, 23, 42, 0.0);
+    z-index: 200;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
 }
+
 .dmDrawerOverlay.dmOverlayVisible.sapMBtn,
 .dmDrawerOverlay.dmOverlayVisible .sapMBtnInner {
-    opacity: 1 !important; pointer-events: all !important;
-}
-.dmDrawerOverlay.dmHidden.sapMBtn,
-.dmDrawerOverlay.dmHidden .sapMBtnInner {
-    opacity: 0 !important; pointer-events: none !important;
+    opacity: 0;
+    pointer-events: all;
 }
 
 
 .dmDrawer {
-    position: fixed !important;
-    top: 3.5rem !important;
-    left: 0 !important;
-    height: calc(100% - 3.5rem) !important;
-    width: 260px !important;
-    background: #0f172a !important;
-    z-index: 300 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    transition: transform 0.26s cubic-bezier(0.4,0,0.2,1) !important;
-    box-shadow: 8px 0 32px rgba(0,0,0,0.25) !important;
-    overflow: hidden !important;
+    position: fixed;
+    top: 3.5rem;
+    left: 0;
+    height: calc(100% - 3.5rem);
+    width: 260px;
+    background: #0f172a;
+    z-index: 300;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.26s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 8px 0 32px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
 }
-.dmDrawerClosed { transform: translateX(-100%) !important; }
-.dmDrawerOpen   { transform: translateX(0) !important; }
+
+.dmDrawerClosed {
+    transform: translateX(-100%);
+}
+
+.dmDrawerOpen {
+    transform: translateX(0);
+}
 
 .dmNavSection {
-    font-size: 0.8rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.14em !important;
-    color: #fdfeff !important;
-    padding: 1.1rem 1.1rem 0.3rem !important;
-    text-transform: uppercase !important;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #fdfeff;
+    padding: 1.1rem 1.1rem 0.3rem;
+    text-transform: uppercase;
 }
 
 .dmDrawerFooter {
-    display: flex !important;
-    align-items: center !important;
-    gap: 0.625rem !important;
-    padding: 0.85rem 1.1rem !important;
-    border-top: 1px solid rgba(255,255,255,0.06) !important;
-    background: rgba(255,255,255,0.02) !important;
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.85rem 1.1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.02);
 }
+
 .dmDrawerFooterAvatar {
-    width: 30px !important;
-    height: 30px !important;
-    border-radius: 50% !important;
-    background: linear-gradient(135deg, #2563eb, #0ea5e9) !important;
-    box-shadow: 0 1px 6px rgba(37,99,235,0.4) !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    font-size: 0.6rem !important;
-    font-weight: 800 !important;
-    color: #fff !important;
-    letter-spacing: 0.04em !important;
-    flex-shrink: 0 !important;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    box-shadow: 0 1px 6px rgba(37, 99, 235, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
 }
-.dmDrawerFooterInfo {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 1px !important;
-    overflow: hidden !important;
-}
+
 .dmDrawerFooterInfo span {
-    font-size: 0.78rem !important;
-    font-weight: 600 !important;
-    color: #e2e8f0 !important;
-    white-space: nowrap !important;
-    overflow: hidden !important;
-    text-overflow: ellipsis !important;
-}
-.dmDrawerFooterInfo small {
-    font-size: 0.65rem !important;
-    color: #475569 !important;
-    letter-spacing: 0.02em !important;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
-.dmContent {
-    padding: 0 !important;
-    margin: 0 !important;
-    width: 100% !important;
-    transition: margin-left 0.26s cubic-bezier(0.4,0,0.2,1),
-                width       0.26s cubic-bezier(0.4,0,0.2,1) !important;
-}
-.dmContentFull    { margin-left: 0 !important; width: 100% !important; }
-.dmContentShifted { margin-left: 260px !important; width: calc(100% - 260px) !important; }
 
-.dmCarousel.sapMCrsl {
-    overflow: hidden !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border-radius: 0 !important;
+.dmSlide1 {
+    background: url("https://images.unsplash.com/photo-1706673250685-fb097ff51733?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover no-repeat;
 }
-.dmCarousel .sapMCrslInner { margin: 0 !important; padding: 0 !important; }
 
-.dmSlide, .dmSlide.sapMPage, .dmSlide.sapMCrslPage {
-    min-height: 340px !important;
-    margin: 0 !important; padding: 0 !important; border-radius: 0 !important;
+.dmSlide2 {
+    background: url("https://images.unsplash.com/photo-1530248809527-ee069dc8373a?q=80&w=1333&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover no-repeat;
 }
-.dmSlide > .sapMPageBg   { background: transparent !important; }
-.dmSlide .sapMPageScroll { height: 100% !important; overflow: hidden !important; }
 
-.dmSlide1, .dmSlide1.sapMPage, .dmSlide1.sapMCrslPage {
-    background: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400&q=80") center/cover no-repeat !important;
-}
-.dmSlide2, .dmSlide2.sapMPage, .dmSlide2.sapMCrslPage {
-    background: url("https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1400&q=80") center/cover no-repeat !important;
-}
-.dmSlide3, .dmSlide3.sapMPage, .dmSlide3.sapMCrslPage {
-    background: url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1400&q=80") center/cover no-repeat !important;
+.dmSlide3 {
+    background: url("https://images.unsplash.com/photo-1699972551272-e0eaee1916b2?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover no-repeat;
 }
 
 .dmSlideContent {
-    height: 340px !important;
-    padding: 0 3rem 3rem !important;
-    background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.18) 55%, transparent 100%) !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: flex-end !important;
-    box-sizing: border-box !important;
+    height: 340px;
+    padding: 0 3rem 3rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.18) 55%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-sizing: border-box;
 }
+
 .dmSlideTitle.sapMTitle {
-    color: #fff !important;
-    font-size: 1.75rem !important;
-    font-weight: 700 !important;
-    letter-spacing: -0.025em !important;
-    text-shadow: 0 2px 8px rgba(0,0,0,0.4) !important;
+    color: #fff;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
+
 .dmSlideDesc.sapMText {
-    color: rgba(255,255,255,0.85) !important;
-    font-size: 0.9375rem !important;
-    margin-top: 6px !important;
-    max-width: 520px !important;
-    text-shadow: 0 1px 4px rgba(0,0,0,0.5) !important;
-    line-height: 1.55 !important;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9375rem;
+    margin-top: 6px;
+    max-width: 520px;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.55;
 }
-.dmCarousel .sapMCrslHud > span {
-    background: rgba(255,255,255,0.15) !important;
-    backdrop-filter: blur(8px) !important;
-    border: 1px solid rgba(255,255,255,0.2) !important;
-    border-radius: 50% !important;
-    color: #fff !important;
-    transition: background 0.18s !important;
-}
-.dmCarousel .sapMCrslHud > span:hover { background: rgba(255,255,255,0.30) !important; }
 
 
 .dmTileRow {
-    background: #f1f5f9 !important;
-    margin: 0 !important;
-    padding: 1.25rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-    display: grid !important;
-    grid-template-columns: repeat(4, 1fr) !important;
-    gap: 1rem !important;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 1.25rem;
+    width: 100%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
 }
 
 .dmTile.sapMGT {
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    min-height: 168px !important;
-    background: #ffffff !important;
-    border: 1px solid #ddd6fe !important;
-    border-radius: 10px !important;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 168px;
+    background: #ffffff;
+    border: 1px solid #ddd6fe;
+    border-radius: 10px;
     box-shadow:
-        0 2px 6px rgba(58,37,140,0.07),
-        0 0 0 0 rgba(101,64,219,0) !important;
-    cursor: pointer !important;
-    position: relative !important;
-    overflow: hidden !important;
-    box-sizing: border-box !important;
+        0 2px 6px rgba(58, 37, 140, 0.07),
+        0 0 0 0 rgba(101, 64, 219, 0);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
     transition:
-        box-shadow 0.24s cubic-bezier(0.34,1.2,0.64,1),
-        transform  0.24s cubic-bezier(0.34,1.2,0.64,1),
-        border-color 0.2s ease !important;
+        box-shadow 0.24s cubic-bezier(0.34, 1.2, 0.64, 1),
+        transform 0.24s cubic-bezier(0.34, 1.2, 0.64, 1),
+        border-color 0.2s ease;
 }
 
-.dmTile.sapMGT::before {
-    content: "" !important;
-    position: absolute !important;
-    top: 0 !important;
-    left: 0 !important;
-    width: 4px !important;
-    height: 100% !important;
-    background: linear-gradient(180deg, #3a258c 0%, #6540db 100%) !important;
-    border-radius: 10px 0 0 10px !important;
-    opacity: 1 !important;
-    transition: width 0.22s ease !important;
-}
-
-
-.dmTile.sapMGT::after {
-    content: "" !important;
-    position: absolute !important;
-    top: 0 !important; left: 0 !important; right: 0 !important;
-    height: 56px !important;
-    background: linear-gradient(180deg, rgba(101,64,219,0.045) 0%, transparent 100%) !important;
-    pointer-events: none !important;
-    border-radius: 10px 10px 0 0 !important;
-}
 
 .dmTile.sapMGT:hover {
-    transform: translateY(-4px) scale(1.015) !important;
+    transform: translateY(-4px) scale(1.015);
     box-shadow:
-        0 10px 28px rgba(58,37,140,0.14),
-        0 2px 8px rgba(58,37,140,0.08) !important;
-    border-color: #a78bfa !important;
-    z-index: 2 !important;
+        0 10px 28px rgba(58, 37, 140, 0.14),
+        0 2px 8px rgba(58, 37, 140, 0.08);
+    border-color: #df0202;
+    z-index: 2;
 }
 
 .dmTile.sapMGT:hover::before {
-    width: 6px !important;
+    width: 6px;
 }
 
 .dmTile.sapMGT .sapMGTContent,
 .dmTile.sapMGT .sapMGTHdrContent,
 .dmTile.sapMGT .sapMGTFtrContent {
-    width: 100% !important;
-    box-sizing: border-box !important;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .dmTile .sapMGTHdrTxt {
-    color: #1e1245 !important;
-    font-size: 0.9375rem !important;
-    font-weight: 700 !important;
-    letter-spacing: -0.01em !important;
-    white-space: normal !important;
+    color: #1e1245;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    white-space: normal;
 }
 
 .dmTile .sapMGTSubHdrTxt {
-    color: #6b7280 !important;
-    font-size: 0.75rem !important;
-    line-height: 1.55 !important;
-    white-space: normal !important;
-    margin-top: 2px !important;
+    color: #6b7280;
+    font-size: 0.75rem;
+    line-height: 1.55;
+    white-space: normal;
+    margin-top: 2px;
 }
 
 .dmTile .sapMGTIconImg .sapUiIcon,
 .dmTile .sapMGTContent .sapUiIcon {
-    color: #6540db !important;
-    font-size: 2rem !important;
-    transition: color 0.22s ease, transform 0.28s cubic-bezier(0.34,1.4,0.64,1) !important;
-    filter: drop-shadow(0 2px 6px rgba(101,64,219,0.22)) !important;
+    color: #d10415;
+    font-size: 2rem;
+    transition: color 0.22s ease, transform 0.28s cubic-bezier(0.34, 1.4, 0.64, 1);
+    filter: drop-shadow(0 2px 6px rgba(101, 64, 219, 0.22));
 }
 
 .dmTile.sapMGT:hover .sapMGTIconImg .sapUiIcon,
 .dmTile.sapMGT:hover .sapMGTContent .sapUiIcon {
-    color: #3a258c !important;
-    transform: scale(1.18) rotate(-4deg) !important;
-    filter: drop-shadow(0 4px 10px rgba(58,37,140,0.32)) !important;
+    color: #d10415;
+    transform: scale(1.18) rotate(-4deg);
+    filter: drop-shadow(0 4px 10px rgba(235, 205, 205, 0.32));
 }
+
 @media (max-width: 900px) {
-    .dmTileRow { grid-template-columns: repeat(2, 1fr) !important; }
-    .dmContentShifted { margin-left: 0 !important; width: 100% !important; }
+    .dmTileRow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dmContentShifted {
+        margin-left: 0;
+        width: 100%;
+    }
 }
+
 @media (max-width: 480px) {
-    .dmTileRow { grid-template-columns: 1fr !important; padding: 0.75rem !important; }
-    .dmSlideContent { padding: 0 1.25rem 2rem !important; }
-    .dmSlideTitle.sapMTitle { font-size: 1.3rem !important; }
+    .dmTileRow {
+        grid-template-columns: 1fr;
+        padding: 0.75rem;
+    }
+
+    .dmSlideContent {
+        padding: 0 1.25rem 2rem;
+    }
+
+    .dmSlideTitle.sapMTitle {
+        font-size: 1.3rem;
+    }
 }
+
 .dmNavBtn.sapMBtn {
-    display: block !important;
-    width: calc(100% - 1.25rem) !important;
-    margin: 1px 0 1px 0.625rem !important;
-    border-radius: 8px !important;
-    border: none !important;
-    margin-bottom: 0.5rem !important;
-    background: transparent !important;
+    display: block;
+    width: calc(100% - 1.25rem);
+    margin: 1px 0 1px 0.625rem;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 0.5rem;
+    background: transparent;
 }
 
 .dmNavBtn.sapMBtn .sapMBtnInner {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-start !important;
-    gap: 0.625rem !important;
-    width: 100% !important;
-    height: 2.5rem !important;
-    padding: 0 0.875rem !important;
-    background: transparent !important;
-    border: none !important;
-    border-radius: 8px !important;
-    box-shadow: none !important;
-    transition: background 0.15s ease, color 0.15s ease !important;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.625rem;
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 0.875rem;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    box-shadow: none;
+    transition: background 0.15s ease, color 0.15s ease;
 }
 
 .dmDrawer {
@@ -408,112 +329,260 @@
 
 
 .dmNavBtn.sapMBtn .sapMBtnInner .sapUiIcon {
-    color: #94a3b8 !important;
-    font-size: 1rem !important;
-    width: 1.1rem !important;
-    flex-shrink: 0 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
+    color: #94a3b8;
+    font-size: 1rem;
+    width: 1.1rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 
 .dmNavBtn.sapMBtn .sapMBtnContent {
-    color: #94a3b8 !important;
-    font-size: 0.845rem !important;
-    font-weight: 500 !important;
-    letter-spacing: -0.005em !important;
-    line-height: 1 !important;
-    white-space: nowrap !important;
-    text-align: left !important;
+    color: #94a3b8;
+    font-size: 0.845rem;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    line-height: 1;
+    white-space: nowrap;
+    text-align: left;
 }
 
 
 .dmNavBtn.sapMBtn:hover .sapMBtnInner {
-    background: rgba(255,255,255,0.07) !important;
+    background: rgba(255, 255, 255, 0.07);
 }
-.dmNavBtn.sapMBtn:hover .sapMBtnContent { color: #e2e8f0 !important; }
-.dmNavBtn.sapMBtn:hover .sapUiIcon      { color: #94a3b8 !important; }
+
+.dmNavBtn.sapMBtn:hover .sapMBtnContent {
+    color: #e2e8f0;
+}
+
+.dmNavBtn.sapMBtn:hover .sapUiIcon {
+    color: #94a3b8;
+}
 
 .dmNavBtn.dmNavBtnActive.sapMBtn {
-    width: 100% !important;
-    margin-left: 0 !important;
-    border-radius: 0 8px 8px 0 !important;
-    background: transparent !important;
+    width: 100%;
+    margin-left: 0;
+    border-radius: 0 8px 8px 0;
+    background: transparent;
 }
+
 .dmNavBtn.dmNavBtnActive.sapMBtn .sapMBtnInner {
-    background: rgba(59,130,246,0.15) !important;
-    padding-left: calc(0.875rem - 3px) !important;
+    background: rgba(59, 130, 246, 0.15);
+    padding-left: calc(0.875rem - 3px);
 }
+
 .dmNavBtn.dmNavBtnActive.sapMBtn .sapMBtnContent {
-    color: #93c5fd !important;
-    font-weight: 600 !important;
+    color: #93c5fd;
+    font-weight: 600;
 }
+
 .dmNavBtn.dmNavBtnActive.sapMBtn .sapUiIcon {
-    color: #60a5fa !important;
+    color: #60a5fa;
 }
 
 .dmTableArea {
-    position: fixed !important;
-    top: 3.5rem !important;
-    left: 260px !important;
-    width: calc(100vw - 260px) !important;
-    height: calc(100vh - 3.5rem) !important;
-    background: #f1f5f9 !important;
-    z-index: 250 !important;
-    padding: 1.25rem !important;
-    box-sizing: border-box !important;
-    overflow-y: auto !important;
-    transition: opacity 0.22s ease, transform 0.22s ease !important;
+    position: fixed;
+    top: 3.5rem;
+    left: 260px;
+    width: calc(100vw - 260px);
+    height: calc(100vh - 3.5rem);
+    background: #f1f5f9;
+    z-index: 250;
+    padding: 1.25rem;
+    box-sizing: border-box;
+    overflow-y: auto;
+    transition: opacity 0.22s ease, transform 0.22s ease;
 }
-.dmTableAreaHidden {
-    opacity: 0 !important;
-    pointer-events: none !important;
-    transform: translateX(-8px) !important;
-}
-.dmHidePanel { display: none !important; }
 
+.dmTableAreaHidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-8px);
+}
+
+.dmHidePanel {
+    display: none;
+}
 
 .dmTableContainer {
-    background: #ffffff !important;
-    border-radius: 12px !important;
-    border: 1px solid #e2e8f0 !important;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.05) !important;
-    overflow: hidden !important;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
 }
 
 
 .dmTableToolbar.sapMTB {
-    background: #ffffff !important;
-    border-bottom: 1px solid #f1f5f9 !important;
-    padding: 0 1rem !important;
-    min-height: 3.25rem !important;
-    border-radius: 12px 12px 0 0 !important;
-}
-.dmTableTitle.sapMTitle {
-    color: #0f172a !important;
-    font-size: 0.9375rem !important;
-    font-weight: 700 !important;
-}
-.dmTableAddBtn.sapMBtn .sapMBtnInner {
-    border-radius: 8px !important;
-    font-size: 0.8125rem !important;
-    font-weight: 600 !important;
-    height: 1.5rem !important;
+    background: #ffffff;
+    border-bottom: 1px solid #f1f5f9;
+    padding: 0 1rem;
+    min-height: 3.25rem;
+    border-radius: 12px 12px 0 0;
 }
 
-.dmTable.sapMList { border-radius: 0 0 12px 12px !important; }
+.dmTable.sapMList {
+    border-radius: 0 0 12px 12px;
+}
+
 .dmTable .sapMListTblHeader {
-    background: #f8fafc !important;
-    border-bottom: 2px solid #e2e8f0 !important;
+    background: #f8fafc;
+    border-bottom: 2px solid #e2e8f0;
 }
+
 .dmTable .sapMListTblHeaderCell {
-    color: #475569 !important;
-    font-size: 0.72rem !important;
-    font-weight: 700 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.07em !important;
-    padding: 0.65rem 1rem !important;
+    color: #475569;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 0.65rem 1rem;
 }
-.dmTable .sapMListTblRow:hover { background: #eff6ff !important; }
-.dmTable .sapMText { color: #334155 !important; font-size: 0.8375rem !important; }
+
+.dmTable .sapMListTblRow:hover {
+    background: #eff6ff;
+}
+
+.dmTable .sapMText {
+    color: #334155;
+    font-size: 0.8375rem;
+}
+
+
+.lightPage {
+    border-radius: 20px;
+    position: relative;
+}
+
+
+
+.headerBar {
+    min-height: 48px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+
+
+.headerBar .sapMBarLeft,
+.headerBar .sapMBarRight {
+    display: flex;
+    align-items: center;
+}
+
+.titleMain {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1;
+    color: #24336c;
+}
+
+.titleSub {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1;
+    color: #24336c;
+}
+
+
+
+
+#commodityTable .sapMColumnHeader .sapMText {
+
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+
+
+.cardPanel {
+    background: rgba(231, 50, 50, 0.205);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+.toolbarStyle {
+
+    background: transparent;
+
+}
+
+
+
+.footerBar {
+
+    border: 2px solid rgba(0, 35, 151, 0.7);
+
+}
+
+.footerText {
+
+    font-size: 13px;
+    color: #000000;
+
+}
+
+
+@media(max-width:768px) {
+
+    .titleMain,
+    .titleSub {
+
+        display: none;
+
+    }
+
+}
+
+
+/* Prevent page scrolling */
+body {
+
+    overflow: hidden;
+
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+    .dmTileRow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dmContent.sapMVBox.dmContentShifted {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .dmTileRow {
+        grid-template-columns: 1fr;
+        padding: 0.75rem;
+    }
+
+    .dmSlideContent.sapMVBox {
+        padding: 0 1.25rem 2rem;
+    }
+
+    .dmSlideContent.sapMVBox .dmSlideTitle.sapMTitle {
+        font-size: 1.3rem;
+    }
+
+    .dmHeader.sapMTB .dmMenuBtn.sapMBtn {
+        display: none;
+    }
+
+    .dmDrawer.sapMVBox,
+    .dmDrawerOverlay.sapMBtn {
+        display: none;
+    }
+
+    .dmTableArea.sapMVBox {
+        left: 0;
+        width: 100vw;
+    }
+}

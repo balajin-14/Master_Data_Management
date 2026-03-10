@@ -3,6 +3,7 @@
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:core="sap.ui.core"
+    xmlns:t="sap.ui.table"
 >
     <App
         id="dmApp"
@@ -25,17 +26,21 @@
                         />
 
                         <Image
-                            src="src\logo.png"
-                            width="28px"
-                            height="28px"
-                            class="dmHeaderLogo"
+                            src="https://images.seeklogo.com/logo-png/36/2/royal-enfield-logo-png_seeklogo-361484.png"
+                            width="40px"
+                            class="sapUiTinyMargin headerLogo"
                         />
-
+                        <Image
+                            src="https://www.motolandiasrl.com/web/img/brand/royal-logo.png"
+                            width="225px"
+                            class="sapUiTinyMargin headerLogo"
+                        />
+                        <!-- 
                         <Title
                             text="Master Data Management"
                             level="H4"
                             class="dmHeaderTitle"
-                        />
+                        /> -->
 
                         <ToolbarSpacer />
 
@@ -197,7 +202,7 @@
                                 header="Commodity Master"
                                 subheader="Stores commodity categories."
                                 frameType="OneByOne"
-                                press="onAccessTool"
+                                press="onOpenCommodity"
                                 class="dmTile"
                             >
                                 <tileContent>
@@ -215,7 +220,7 @@
                                 header="RawMaterial Master"
                                 subheader="Stores raw material details."
                                 frameType="OneByOne"
-                                press="onAccessTool"
+                                press="onOpenRawMaterial"
                                 class="dmTile"
                             >
                                 <tileContent>
@@ -233,7 +238,7 @@
                                 header="RawMaterial Assignment"
                                 subheader="Links raw materials to commodities."
                                 frameType="OneByOne"
-                                press="onAccessTool"
+                                press="onOpenMaterialAssignment"
                                 class="dmTile"
                             >
                                 <tileContent>
@@ -251,7 +256,7 @@
                                 header="MaterialCosting Sheet"
                                 subheader="Stores material cost details."
                                 frameType="OneByOne"
-                                press="onAccessTool"
+                                press="onOpenMaterialCosting"
                                 class="dmTile"
                             >
                                 <tileContent>
@@ -285,7 +290,6 @@
                                         width="200px"
                                         placeholder="Search..."
                                     />
-                                     
                                 </Toolbar>
 
                                 <Table
@@ -299,7 +303,7 @@
                                         </Column>
                                         <Column>
                                             <Text text="Name" />
-                                        </Column>                                        
+                                        </Column>
                                     </columns>
 
                                     <items>
@@ -328,10 +332,9 @@
                                         width="200px"
                                         placeholder="Search..."
                                     />
-                                     
                                 </Toolbar>
 
-                                  <Table
+                                <Table
                                     class="dmTable"
                                     items="{/businessPartners}"
                                     alternateRowColors="true"
@@ -345,7 +348,7 @@
                                         </Column>
                                         <Column>
                                             <Text text="Type" />
-                                        </Column>                                       
+                                        </Column>
                                     </columns>
 
                                     <items>
@@ -375,10 +378,9 @@
                                         width="200px"
                                         placeholder="Search..."
                                     />
-                                     
                                 </Toolbar>
 
-                                   <Table
+                                <Table
                                     class="dmTable"
                                     items="{/businessPartners}"
                                     alternateRowColors="true"
@@ -426,10 +428,9 @@
                                         width="200px"
                                         placeholder="Search..."
                                     />
-                                     
                                 </Toolbar>
 
-                                   <Table
+                                <Table
                                     class="dmTable"
                                     items="{/businessPartners}"
                                     alternateRowColors="true"
